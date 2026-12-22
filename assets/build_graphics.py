@@ -103,8 +103,15 @@ for mid, val, sub in kap:
     bar(g, 80, y + 36, val, m["color"], de(val))
     g.text(80, y + 122, sub, 15, C["muted"], font=M)
     y += 152
-g.rect(848, 282, 18, 14, C["text"], rx=3); g.text(874, 295, "1k Kontext (Modellfarbe)", 15, C["dim"])
-g.rect(1130, 282, 18, 14, C["text"], rx=3, opacity=0.4); g.text(1156, 295, "4k Kontext (40 %)", 15, C["dim"])
+# Legend swatches in the oMLX model colors themselves (1k full, 4k at 40 %)
+omlx_colors = [BY_ID[m]["color"] for m in
+               ("qwen3.6-35b-a3b-4bit", "nace-ai--Qwen4-35B-A3B-MLX-4bit",
+                "Muse-Glimmer-1.5-30B-Uncensored-oQ4e", "gemma-4-31b-it-abliterated-4bit-mlx")]
+for lx, opacity, label in [(848, None, "1k Kontext · Modellfarbe"),
+                           (1130, 0.4, "4k Kontext · Modellfarbe 40 %")]:
+    for i, col in enumerate(omlx_colors):
+        g.rect(lx + i * 11, 282, 11, 14, col, rx=0, opacity=opacity)
+    g.text(lx + 54, 295, label, 15, C["dim"])
 # legend sits above the row grid; first oMLX row aligns with first Kapitsa row
 omlx = [("qwen3.6-35b-a3b-4bit", 91.1, 84.6, "PP 1.242/1.254 · Peak 19,4/20,1 GB · MMLU 88/100"),
         ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 81.7, 46.9, "PP 754/815 · Peak 22,3/22,5 GB · MTP"),

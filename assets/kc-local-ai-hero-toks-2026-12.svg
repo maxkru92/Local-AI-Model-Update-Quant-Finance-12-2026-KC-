@@ -39,10 +39,16 @@
 <rect x="80" y="822" width="177.52" height="26" rx="5" fill="#d4af37"/>
 <text x="656" y="843" fill="#d4af37" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="21" font-weight="700" text-anchor="start">63,4</text>
 <text x="80" y="908" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="15" font-weight="400" text-anchor="start">Agent-Ready 72 · 5/9 Tools · Median, 3 Läufe</text>
-<rect x="848" y="282" width="18" height="14" rx="3" fill="#c8d6dc"/>
-<text x="874" y="295" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">1k Kontext (Modellfarbe)</text>
-<rect x="1130" y="282" width="18" height="14" rx="3" fill="#c8d6dc" fill-opacity="0.4"/>
-<text x="1156" y="295" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">4k Kontext (40 %)</text>
+<rect x="848" y="282" width="11" height="14" rx="0" fill="#00ffbb"/>
+<rect x="859" y="282" width="11" height="14" rx="0" fill="#00e5ff"/>
+<rect x="870" y="282" width="11" height="14" rx="0" fill="#8b5cf6"/>
+<rect x="881" y="282" width="11" height="14" rx="0" fill="#f59e0b"/>
+<text x="902" y="295" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">1k Kontext · Modellfarbe</text>
+<rect x="1130" y="282" width="11" height="14" rx="0" fill="#00ffbb" fill-opacity="0.4"/>
+<rect x="1141" y="282" width="11" height="14" rx="0" fill="#00e5ff" fill-opacity="0.4"/>
+<rect x="1152" y="282" width="11" height="14" rx="0" fill="#8b5cf6" fill-opacity="0.4"/>
+<rect x="1163" y="282" width="11" height="14" rx="0" fill="#f59e0b" fill-opacity="0.4"/>
+<text x="1184" y="295" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">4k Kontext · Modellfarbe 40 %</text>
 <rect x="848" y="312" width="8" height="44" rx="3" fill="#00ffbb"/>
 <text x="872" y="330" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" text-anchor="start">Qwen3.6-35B-A3B</text>
 <text x="872" y="354" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="400" text-anchor="start">qwen3.6-35b-a3b-4bit</text>
