@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940" role="img" aria-label="Stärke-Disziplinen — Quant Trading, Quant Coding, Quant Analyse, Agent Ops">
+<rect x="0" y="0" width="1600" height="940" rx="0" fill="#04080c"/>
+<text x="48" y="62" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="2">KRUPP CAPITAL</text>
+<text x="320" y="62" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="2">· LOCAL AI STACK</text>
+<text x="1552" y="62" fill="#d4af37" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end" letter-spacing="2">QUANT RESEARCH</text>
+<text x="48" y="112" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">Stärke-Disziplinen</text>
+<text x="48" y="146" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">KC-Routing, qualitativ — kein Score, kein Benchmark · Primär = erste Wahl · Support = zuarbeiten/prüfen</text>
+<line x1="48" y1="168" x2="1552" y2="168" stroke="#16242e" stroke-width="1"/>
+<text x="48" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.5">MODELL</text>
+<text x="670" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.5">QUANT TRADING</text>
+<text x="930" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.5">QUANT CODING</text>
+<text x="1190" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.5">QUANT ANALYSE</text>
+<text x="1450" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.5">AGENT / OPS</text>
+<line x1="48" y1="224" x2="1552" y2="224" stroke="#16242e" stroke-width="1"/>
+<rect x="48" y="228" width="1504" height="88" rx="8" fill="#0a1218"/>
+<rect x="48" y="242" width="8" height="60" rx="3" fill="#00ffbb"/>
+<text x="76" y="284" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">Qwen3.6-35B-A3B</text>
+<rect x="585.0" y="248" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="670" y="280" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<rect x="845.0" y="248" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="930" y="280" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<rect x="1105.0" y="248" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="1190" y="280" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<rect x="1365.0" y="248" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="1450" y="280" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<line x1="48" y1="320" x2="1552" y2="320" stroke="#16242e" stroke-width="1"/>
+<rect x="48" y="338" width="8" height="60" rx="3" fill="#00e5ff"/>
+<text x="76" y="380" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">Qwen4-35B-A3B</text>
+<rect x="585.0" y="344" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="670" y="376" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<rect x="845.0" y="344" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="930" y="376" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<rect x="1105.0" y="344" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="1190" y="376" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<rect x="1365.0" y="344" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="1450" y="376" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<line x1="48" y1="416" x2="1552" y2="416" stroke="#16242e" stroke-width="1"/>
+<rect x="48" y="420" width="1504" height="88" rx="8" fill="#0a1218"/>
+<rect x="48" y="434" width="8" height="60" rx="3" fill="#8b5cf6"/>
+<text x="76" y="476" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">Nemotron-3.5 Lightning</text>
+<rect x="585.0" y="440" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="670" y="472" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<rect x="845.0" y="440" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="930" y="472" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<rect x="1105.0" y="440" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="1190" y="472" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<rect x="1365.0" y="440" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="1450" y="472" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<line x1="48" y1="512" x2="1552" y2="512" stroke="#16242e" stroke-width="1"/>
+<rect x="48" y="530" width="8" height="60" rx="3" fill="#d4af37"/>
+<text x="76" y="572" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">Nemotron Dory 1.0 4B</text>
+<rect x="538.0" y="536" width="264" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="670" y="568" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT (VORFILTER)</text>
+<rect x="792.0" y="536" width="276" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="930" y="568" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT (KLEINTEILE)</text>
+<text x="1190" y="574" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle">—</text>
+<rect x="1321.5" y="536" width="257" height="48" rx="8" fill="#00e5ff"/>
+<text x="1450" y="568" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR (SENTINEL)</text>
+<line x1="48" y1="608" x2="1552" y2="608" stroke="#16242e" stroke-width="1"/>
+<rect x="48" y="612" width="1504" height="88" rx="8" fill="#0a1218"/>
+<rect x="48" y="626" width="8" height="60" rx="3" fill="#8b5cf6"/>
+<text x="76" y="668" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">Muse Glimmer 1.5 30B</text>
+<rect x="544.0" y="632" width="252" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="670" y="664" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT (SPARRING)</text>
+<rect x="814.5" y="632" width="231" height="48" rx="8" fill="#00e5ff"/>
+<text x="930" y="664" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR (REVIEW)</text>
+<rect x="1105.0" y="632" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="1190" y="664" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<rect x="1365.0" y="632" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="1450" y="664" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<line x1="48" y1="704" x2="1552" y2="704" stroke="#16242e" stroke-width="1"/>
+<rect x="48" y="722" width="8" height="60" rx="3" fill="#3b82f6"/>
+<text x="76" y="764" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">Gemma-4-31B</text>
+<rect x="585.0" y="728" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="670" y="760" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<rect x="845.0" y="728" width="170" height="48" rx="8" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="930" y="760" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0.5">SUPPORT</text>
+<rect x="1105.0" y="728" width="170" height="48" rx="8" fill="#00e5ff"/>
+<text x="1190" y="760" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRIMÄR</text>
+<text x="1450" y="766" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle">—</text>
+<line x1="48" y1="800" x2="1552" y2="800" stroke="#16242e" stroke-width="1"/>
+<rect x="0" y="864" width="1600" height="76" rx="0" fill="#0e1820"/>
+<line x1="0" y1="864" x2="1600" y2="864" stroke="#16242e" stroke-width="1"/>
+<text x="48" y="911" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start">TAKEAWAY  Trading bleibt Support für alle — Pricer, Risk-Engine und Trader entscheiden, kein Modell tradet.</text>
+<text x="1552" y="911" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="15" font-weight="400" text-anchor="end">SOURCE  KC-Routing 12/2026 · data/models.json</text>
+</svg>

@@ -35,6 +35,10 @@ Runtimes: **Kapitsa** (Speed Lane) + **oMLX** (Breadth Lane)
 
 ## Aktueller Stack
 
+![Aktueller Stack — Modelle, Runtime, Rolle und Benchmark 21.12.2026](assets/kc-local-ai-stack-2026-12.svg)
+
+<details><summary>Tabelle als Text</summary>
+
 | Modell | Runtime | Rolle bei KC | Benchmark 21.12.2026 |
 |---|---|---|---|
 | `qwen3.6-35b-a3b-4bit` | Kapitsa + oMLX | Daily Driver: Coding, Analyse, Agentik | Agent-Ready 96 · 9/9 Tools · 189.9 tok/s (Kapitsa) |
@@ -43,6 +47,8 @@ Runtimes: **Kapitsa** (Speed Lane) + **oMLX** (Breadth Lane)
 | `nemotron-labs-dory1.0-4b-nvfp4` | Kapitsa | Sentinel / Router | Agent-Ready 72 · 5/9 Tools · 63.4 tok/s (Median) · 3.3 GB |
 | `Muse-Glimmer-1.5-30B-Uncensored-oQ4e` | oMLX | Deep Second Opinion | 16.1 tok/s TG (1k) · 15.6 tok/s (4k) · 16.2 GB Peak |
 | `gemma-4-31b-it-abliterated-4bit-mlx` | oMLX | Researcher / Erklärer | extern: ~15 tok/s (M4 Max, HF-Card) · Agent-12 11/12 + 8/8, 26 tok/s (M5 Max) |
+
+</details>
 
 Zwei Lanes, ein Grund: **Kapitsa** ist auf Qwen + Nemotron spezialisiert und
 liefert den Durchsatz für Agenten-Arbeit. **oMLX** trägt die Breite — dichte
@@ -54,6 +60,10 @@ KC-Routing ist eine qualitative Einschätzung aus Einsatz + Benchmark,
 **kein Score und kein Benchmark**. Primär = erste Wahl für diese Disziplin,
 Support = zuarbeiten/prüfen, — = nicht dafür einsetzen.
 
+![Stärke-Disziplinen — Quant Trading, Quant Coding, Quant Analyse, Agent/Ops](assets/kc-local-ai-disciplines-2026-12.svg)
+
+<details><summary>Tabelle als Text</summary>
+
 | Modell | Quant Trading | Quant Coding | Quant Analyse | Agent / Ops |
 |---|---|---|---|---|
 | Qwen3.6-35B-A3B | Support | **Primär** | **Primär** | **Primär** |
@@ -62,6 +72,8 @@ Support = zuarbeiten/prüfen, — = nicht dafür einsetzen.
 | Nemotron Dory 1.0 4B | Support (Vorfilter) | Support (Kleinteile) | — | **Primär** (Sentinel) |
 | Muse Glimmer 1.5 30B | Support (Sparring) | **Primär** (Review) | **Primär** | Support |
 | Gemma-4-31B | Support | Support | **Primär** | — |
+
+</details>
 
 ### Was das konkret heißt
 
@@ -209,4 +221,8 @@ Update vom 21.12.2026.
 - [assets/kc-local-ai-overview-2026-12.svg](assets/kc-local-ai-overview-2026-12.svg) —
   Übersichtsgrafik im KC-Design-System v2.0 (Canvas `#04080c`, Cyan `#00e5ff`,
   Green `#00ffbb`, Gold `#d4af37`, Violet `#8b5cf6`, Blue `#3b82f6`)
+- [assets/kc-local-ai-stack-2026-12.svg](assets/kc-local-ai-stack-2026-12.svg) —
+  Aktueller Stack als lesbare Grafik (Tabelle zusätzlich als Text im README)
+- [assets/kc-local-ai-disciplines-2026-12.svg](assets/kc-local-ai-disciplines-2026-12.svg) —
+  Stärke-Disziplinen als lesbare Grafik
 - [docs/index.html](docs/index.html) — interaktive ECharts-Version der Benchmarks
