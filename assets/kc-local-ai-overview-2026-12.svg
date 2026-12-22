@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-label="Krupp Capital Local AI Stack Übersicht, Benchmark 21.12.2026">
+<rect x="0" y="0" width="1600" height="1040" rx="0" fill="#04080c"/>
+<text x="40" y="54" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="2">KRUPP CAPITAL</text>
+<text x="318" y="54" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="2">· LOCAL AI STACK</text>
+<text x="40" y="84" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Local AI Setup — 12/2026 · Benchmark 21.12.2026 · Apple M3 Max (30c) · 36 GB · Kapitsa Speed Lane + oMLX Breadth Lane</text>
+<text x="1560" y="54" fill="#d4af37" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" letter-spacing="2">QUANT RESEARCH</text>
+<text x="1560" y="84" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">kein Signal · keine Execution</text>
+<line x1="40" y1="104" x2="1560" y2="104" stroke="#16242e" stroke-width="1"/>
+<rect x="40" y="124" width="740" height="392" rx="6" fill="#0a1218" stroke="#16242e" stroke-width="1"/>
+<text x="64" y="158" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.5">KAPITSA — AGENT-READY SCORE</text>
+<text x="64" y="180" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" text-anchor="start">Tool Calls 40 · 32K Prompt 20 · Writing 20 · Context 20 · Kontext 66K</text>
+<text x="64" y="214" fill="#e6f1f5" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14.5" font-weight="600" text-anchor="start">qwen3.6-35b-a3b-4bit</text>
+<text x="756" y="214" fill="#00ffbb" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="22" font-weight="700" text-anchor="end">96</text>
+<rect x="64" y="224" width="560" height="12" rx="3" fill="#101c25"/>
+<rect x="64" y="224" width="537.6" height="12" rx="3" fill="#00ffbb"/>
+<text x="640" y="235" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">9/9 Tools</text>
+<text x="64" y="256" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">189.9 tok/s Gen · DFlash2 · 20.9 GB</text>
+<text x="64" y="290" fill="#e6f1f5" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14.5" font-weight="600" text-anchor="start">nace-ai--Qwen4-35B-A3B-MLX-4bit</text>
+<text x="756" y="290" fill="#00e5ff" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="22" font-weight="700" text-anchor="end">87</text>
+<rect x="64" y="300" width="560" height="12" rx="3" fill="#101c25"/>
+<rect x="64" y="300" width="487.2" height="12" rx="3" fill="#00e5ff"/>
+<text x="640" y="311" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">7/9 Tools</text>
+<text x="64" y="332" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">91.5 tok/s Gen · MTP · 21.8 GB</text>
+<text x="64" y="366" fill="#e6f1f5" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14.5" font-weight="600" text-anchor="start">nemotron-3.5-lightning-nvfp4</text>
+<text x="756" y="366" fill="#8b5cf6" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="22" font-weight="700" text-anchor="end">86</text>
+<rect x="64" y="376" width="560" height="12" rx="3" fill="#101c25"/>
+<rect x="64" y="376" width="481.6" height="12" rx="3" fill="#8b5cf6"/>
+<text x="640" y="387" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">7/9 Tools</text>
+<text x="64" y="408" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">135.6 tok/s Gen · Standard · 18.5 GB</text>
+<text x="64" y="442" fill="#e6f1f5" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14.5" font-weight="600" text-anchor="start">nemotron-labs-dory1.0-4b-nvfp4</text>
+<text x="756" y="442" fill="#d4af37" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="22" font-weight="700" text-anchor="end">72</text>
+<rect x="64" y="452" width="560" height="12" rx="3" fill="#101c25"/>
+<rect x="64" y="452" width="403.2" height="12" rx="3" fill="#d4af37"/>
+<text x="640" y="463" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">5/9 Tools</text>
+<text x="64" y="484" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">63.4 tok/s Gen (Median, 3 Läufe) · 3.3 GB</text>
+<text x="64" y="500" fill="#00ffbb" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">Daily Driver: Qwen3.6 — einziger 9/9-Tool-Lauf, höchster Score.</text>
+<rect x="820" y="124" width="740" height="392" rx="6" fill="#0a1218" stroke="#16242e" stroke-width="1"/>
+<text x="844" y="158" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.5">oMLX — GENERATION (TG tok/s)</text>
+<text x="844" y="180" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" text-anchor="start">Code (Python) · PP 1k/4k → TG 128 · oMLX v0.8.8 · macOS 27.2.1</text>
+<rect x="844" y="194" width="14" height="10" rx="2" fill="#00e5ff"/>
+<text x="864" y="203" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">1k Kontext</text>
+<rect x="954" y="194" width="14" height="10" rx="2" fill="#3b82f6"/>
+<text x="974" y="203" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">4k Kontext</text>
+<text x="844" y="238" fill="#e6f1f5" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14.5" font-weight="600" text-anchor="start">qwen3.6-35b-a3b-4bit</text>
+<rect x="844" y="248" width="520" height="14" rx="3" fill="#101c25"/>
+<rect x="844" y="248" width="473.72" height="14" rx="3" fill="#00e5ff"/>
+<text x="1376" y="260" fill="#00e5ff" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="700" text-anchor="start">91.1</text>
+<rect x="844" y="272" width="520" height="14" rx="3" fill="#101c25"/>
+<rect x="844" y="272" width="439.92" height="14" rx="3" fill="#3b82f6"/>
+<text x="1376" y="284" fill="#3b82f6" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="700" text-anchor="start">84.6</text>
+<text x="844" y="314" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">PP 1,242/1,254 · Peak 19.4/20.1 GB · MMLU 88/100</text>
+<text x="844" y="334" fill="#e6f1f5" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14.5" font-weight="600" text-anchor="start">nace-ai--Qwen4-35B-A3B-MLX-4bit</text>
+<rect x="844" y="344" width="520" height="14" rx="3" fill="#101c25"/>
+<rect x="844" y="344" width="424.84" height="14" rx="3" fill="#00e5ff"/>
+<text x="1376" y="356" fill="#00e5ff" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="700" text-anchor="start">81.7</text>
+<rect x="844" y="368" width="520" height="14" rx="3" fill="#101c25"/>
+<rect x="844" y="368" width="243.88" height="14" rx="3" fill="#3b82f6"/>
+<text x="1376" y="380" fill="#3b82f6" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="700" text-anchor="start">46.9</text>
+<text x="844" y="410" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">PP 754/815 · Peak 22.3/22.5 GB · MTP</text>
+<text x="844" y="430" fill="#e6f1f5" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14.5" font-weight="600" text-anchor="start">Muse-Glimmer-1.5-30B-oQ4e</text>
+<rect x="844" y="440" width="520" height="14" rx="3" fill="#101c25"/>
+<rect x="844" y="440" width="83.72" height="14" rx="3" fill="#00e5ff"/>
+<text x="1376" y="452" fill="#00e5ff" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="700" text-anchor="start">16.1</text>
+<rect x="844" y="464" width="520" height="14" rx="3" fill="#101c25"/>
+<rect x="844" y="464" width="81.12" height="14" rx="3" fill="#3b82f6"/>
+<text x="1376" y="476" fill="#3b82f6" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" font-weight="700" text-anchor="start">15.6</text>
+<text x="844" y="506" fill="#8fa3ad" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">PP 164/159 · Peak 16.2/16.4 GB · dense</text>
+<text x="844" y="500" fill="#8b5cf6" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">Glimmer ist langsam, aber die Deep-Second-Opinion — Speed ≠ Urteil.</text>
+<rect x="40" y="536" width="1520" height="392" rx="6" fill="#0a1218" stroke="#16242e" stroke-width="1"/>
+<text x="64" y="570" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.5">STÄRKE-DISZIPLINEN — KC-ROUTING (qualitativ, kein Benchmark)</text>
+<text x="760" y="570" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle">Quant Trading</text>
+<text x="985" y="570" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle">Quant Coding</text>
+<text x="1210" y="570" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle">Quant Analyse</text>
+<text x="1435" y="570" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle">Agent / Ops</text>
+<rect x="64" y="592" width="8" height="40" rx="2" fill="#00ffbb"/>
+<text x="86" y="610" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Qwen3.6-35B-A3B</text>
+<text x="86" y="629" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Kapitsa + oMLX · Daily Driver</text>
+<rect x="678" y="596" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="760" y="618" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="903" y="596" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="985" y="618" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="1128" y="596" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="1210" y="618" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="1353" y="596" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="1435" y="618" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="64" y="644" width="8" height="40" rx="2" fill="#00e5ff"/>
+<text x="86" y="662" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Qwen4-35B-A3B</text>
+<text x="86" y="681" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Kapitsa + oMLX · Long-Context-Kandidat</text>
+<rect x="678" y="648" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="760" y="670" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="903" y="648" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="985" y="670" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="1128" y="648" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="1210" y="670" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="1353" y="648" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="1435" y="670" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="64" y="696" width="8" height="40" rx="2" fill="#8b5cf6"/>
+<text x="86" y="714" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Nemotron-3.5 Lightning</text>
+<text x="86" y="733" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Kapitsa · Execution Layer</text>
+<rect x="678" y="700" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="760" y="722" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="903" y="700" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="985" y="722" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="1128" y="700" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="1210" y="722" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="1353" y="700" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="1435" y="722" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="64" y="748" width="8" height="40" rx="2" fill="#d4af37"/>
+<text x="86" y="766" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Nemotron Dory 1.0 4B</text>
+<text x="86" y="785" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Kapitsa · Sentinel / Router</text>
+<rect x="678" y="752" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="760" y="774" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="903" y="752" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="985" y="774" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<text x="1210" y="775" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">—</text>
+<rect x="1353" y="752" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="1435" y="774" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="64" y="800" width="8" height="40" rx="2" fill="#8b5cf6"/>
+<text x="86" y="818" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Muse Glimmer 1.5 30B</text>
+<text x="86" y="837" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">oMLX · Deep Second Opinion</text>
+<rect x="678" y="804" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="760" y="826" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="903" y="804" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="985" y="826" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="1128" y="804" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="1210" y="826" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<rect x="1353" y="804" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="1435" y="826" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="64" y="852" width="8" height="40" rx="2" fill="#3b82f6"/>
+<text x="86" y="870" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Gemma-4-31B abliterated</text>
+<text x="86" y="889" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">oMLX · Researcher — kein Lauf 21.12.</text>
+<rect x="678" y="856" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="760" y="878" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="903" y="856" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
+<text x="985" y="878" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
+<rect x="1128" y="856" width="164" height="34" rx="5" fill="#00e5ff"/>
+<text x="1210" y="878" fill="#04080c" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">PRIMÄR</text>
+<text x="1435" y="879" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">—</text>
+<text x="64" y="916" fill="#d4af37" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">Trading bleibt bewusst SUPPORT: Briefing, Pre-Mortem, Journal, Struktur-Kritik — Pricer, Risk-Engine und Trader entscheiden.</text>
+<rect x="0" y="948" width="1600" height="92" rx="0" fill="#0e1820"/>
+<line x1="0" y1="948" x2="1600" y2="948" stroke="#16242e" stroke-width="1"/>
+<rect x="40" y="968" width="14" height="10" rx="2" fill="#00e5ff"/>
+<text x="60" y="977" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Primär / 1k</text>
+<rect x="230" y="968" width="14" height="10" rx="2" fill="#3b82f6"/>
+<text x="250" y="977" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">4k / Research</text>
+<rect x="420" y="968" width="14" height="10" rx="2" fill="#00ffbb"/>
+<text x="440" y="977" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Daily Driver</text>
+<rect x="610" y="968" width="14" height="10" rx="2" fill="#8b5cf6"/>
+<text x="630" y="977" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Second Opinion</text>
+<rect x="800" y="968" width="14" height="10" rx="2" fill="#d4af37"/>
+<text x="820" y="977" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Governance</text>
+<text x="40" y="1006" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" text-anchor="start">TAKEAWAY  Qwen3.6 führt Agentik + Durchsatz, Qwen4 bringt Long-Context, Nemotron führt aus, Dory wacht, Glimmer widerspricht.</text>
+<text x="1560" y="1006" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" font-weight="400" text-anchor="end">SOURCE  Benchmark-Paket 21.12.2026 · M3 Max 36 GB</text>
+<text x="1560" y="977" fill="#f59e0b" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end">Engine-Werte nicht 1:1 vergleichbar (DFlash2/MTP/Standard)</text>
+</svg>

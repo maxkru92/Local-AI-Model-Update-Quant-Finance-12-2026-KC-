@@ -1,0 +1,215 @@
+{
+  "as_of": "2026-12-21",
+  "hardware": {
+    "chip": "Apple M3 Max (30 GPU cores)",
+    "ram_gb": 36
+  },
+  "source_package": "Benchmark Test Local AI 21.12.2026",
+  "comparability_note": "Kapitsa and oMLX values are not directly comparable: different engines, decoding (DFlash2/MTP/Standard) and test designs. Agent-Ready Score is Kapitsa's composite (tool calls 40, 32K prompt 20, writing 20, context 20), not a KC score.",
+  "kapitsa": {
+    "agent_ready_context_k": 66,
+    "agent_ready": [
+      {
+        "model": "qwen3.6-35b-a3b-4bit",
+        "score": 96,
+        "label": "Agent-ready",
+        "tool_calls": "9/9",
+        "prompt_32k_s": 34,
+        "writing_tok_s": 204
+      },
+      {
+        "model": "nace-ai--Qwen4-35B-A3B-MLX-4bit",
+        "score": 87,
+        "label": "Agent-ready",
+        "tool_calls": "7/9",
+        "prompt_32k_s": 32,
+        "writing_tok_s": 91
+      },
+      {
+        "model": "nemotron-3.5-lightning-nvfp4",
+        "score": 86,
+        "label": "Agent-ready",
+        "tool_calls": "7/9",
+        "prompt_32k_s": 36,
+        "writing_tok_s": 125
+      },
+      {
+        "model": "nemotron-labs-dory1.0-4b-nvfp4",
+        "score": 72,
+        "label": "Good for agents",
+        "tool_calls": "5/9",
+        "prompt_32k_s": 66,
+        "writing_tok_s": 49
+      }
+    ],
+    "results": [
+      {
+        "model": "qwen3.6-35b-a3b-4bit",
+        "generation_tok_s": 189.9,
+        "prefill_tok_s": 1404,
+        "ttft_s": 2.9,
+        "tool_calling": "Pass",
+        "peak_memory_gb": 20.9,
+        "decoding": "DFlash2"
+      },
+      {
+        "model": "nemotron-3.5-lightning-nvfp4",
+        "generation_tok_s": 135.6,
+        "prefill_tok_s": 1215,
+        "ttft_s": 3.4,
+        "tool_calling": "Pass",
+        "peak_memory_gb": 18.5,
+        "decoding": "Standard"
+      },
+      {
+        "model": "nace-ai--Qwen4-35B-A3B-MLX-4bit",
+        "generation_tok_s": 91.5,
+        "prefill_tok_s": 1098,
+        "ttft_s": 3.8,
+        "tool_calling": "Pass",
+        "peak_memory_gb": 21.8,
+        "decoding": "MTP"
+      },
+      {
+        "model": "nemotron-labs-dory1.0-4b-nvfp4",
+        "generation_tok_s": 63.6,
+        "prefill_tok_s": 688,
+        "ttft_s": 6.1,
+        "tool_calling": "Pass",
+        "peak_memory_gb": 3.3,
+        "decoding": "Standard",
+        "run": 1
+      },
+      {
+        "model": "nemotron-labs-dory1.0-4b-nvfp4",
+        "generation_tok_s": 63.4,
+        "prefill_tok_s": 668,
+        "ttft_s": 6.3,
+        "tool_calling": "Pass",
+        "peak_memory_gb": 3.3,
+        "decoding": "Standard",
+        "run": 2
+      },
+      {
+        "model": "nemotron-labs-dory1.0-4b-nvfp4",
+        "generation_tok_s": 62.3,
+        "prefill_tok_s": 715,
+        "ttft_s": 5.9,
+        "tool_calling": "Pass",
+        "peak_memory_gb": 3.3,
+        "decoding": "Standard",
+        "run": 3
+      }
+    ]
+  },
+  "omlx": {
+    "version": "0.8.8",
+    "macos": "27.2.1",
+    "context": "Code (Python)",
+    "models": [
+      {
+        "model": "qwen3.6-35b-a3b-4bit",
+        "engine": "Auto",
+        "single": [
+          {
+            "pp_tokens": 1024,
+            "tg_tokens": 128,
+            "ttft_ms": 824.2,
+            "tpot_ms": 11.1,
+            "pp_tok_s": 1242.4,
+            "tg_tok_s": 91.1,
+            "e2e_s": 2.2,
+            "throughput": 516.7,
+            "peak_memory_gb": 19.4
+          },
+          {
+            "pp_tokens": 4096,
+            "tg_tokens": 128,
+            "ttft_ms": 3266.1,
+            "tpot_ms": 11.9,
+            "pp_tok_s": 1254.1,
+            "tg_tok_s": 84.6,
+            "e2e_s": 4.8,
+            "throughput": 883.8,
+            "peak_memory_gb": 20.1
+          }
+        ],
+        "batch_tg_tok_s": {
+          "1x": 91.1,
+          "2x": 132.1,
+          "4x": 195.5
+        },
+        "accuracy": {
+          "mmlu_percent": 88.0,
+          "mmlu_correct": "88/100",
+          "duration_s": 755.1
+        }
+      },
+      {
+        "model": "nace-ai--Qwen4-35B-A3B-MLX-4bit",
+        "acceleration": "Lightning MTP",
+        "metadata_note": "oMLX export description says 8bit although the model name says MLX-4bit; flagged, not smoothed over.",
+        "single": [
+          {
+            "context_tokens": 1024,
+            "ttft_ms": 1359,
+            "pp_tok_s": 753.8,
+            "tg_tok_s": 81.7,
+            "peak_memory_gb": 22.3,
+            "source": "https://omlx.ai/benchmarks/performance/g0xxz7km"
+          },
+          {
+            "context_tokens": 4096,
+            "ttft_ms": 5028,
+            "pp_tok_s": 814.7,
+            "tg_tok_s": 46.9,
+            "peak_memory_gb": 22.5,
+            "source": "https://omlx.ai/benchmarks/performance/lge1ubur"
+          }
+        ],
+        "batch_tg_tok_s": {
+          "1x": 81.7,
+          "2x": 67.1,
+          "4x": 94.0
+        }
+      },
+      {
+        "model": "Muse-Glimmer-1.5-30B-Uncensored-oQ4e",
+        "single": [
+          {
+            "context_tokens": 1024,
+            "ttft_ms": 6253,
+            "pp_tok_s": 163.8,
+            "tg_tok_s": 16.1,
+            "peak_memory_gb": 16.2,
+            "source": "https://omlx.ai/benchmarks/performance/2jfr1n3z"
+          },
+          {
+            "context_tokens": 4096,
+            "ttft_ms": 25726,
+            "pp_tok_s": 159.2,
+            "tg_tok_s": 15.6,
+            "peak_memory_gb": 16.4,
+            "source": "https://omlx.ai/benchmarks/performance/9necqig1"
+          }
+        ],
+        "batch_tg_tok_s": {
+          "1x": 16.1,
+          "2x": 29.7,
+          "4x": 52.2
+        }
+      }
+    ]
+  },
+  "not_benchmarked": [
+    "gemma-4-31b-it-abliterated-4bit-mlx"
+  ],
+  "source_files_sha256": {
+    "Kapitsa Modelle - Benchmark Test - 21.12.2026.png": "11a13e7073d5df2970dcd669b0721243fb372f3554edc6e6e0e222532c94ae59",
+    "oMLX Benchmark Tests - Durchsatz & Genauigkeit - 21.12.2026.txt": "57a1aa617902ad3b8b917a9d59d15dc9b6db3e61853a20824905fbdef2701dbb",
+    "Muse-Glimmer-1.5-30B-Uncensored-oQ4e on M3 Max (30c).md": "05d823c448e43f41840c136c8214110af135a293905cb64cec46c0ca3f3198aa",
+    "Muse-Glimmer-1.5-30B-Uncensored-oQ4e on M3 Max (30c) (1).md": "a3fbafd709657c6531523359c409719653909a7702266a54d53399cb1611921e",
+    "nace-ai--Qwen4-35B-A3B-MLX-4bit on M3 Max (30c).md": "51aae4a93b61ea479c3fd93c2e5d4fce9e6388b5740c4901503dc122028d2fd5",
+    "nace-ai--Qwen4-35B-A3B-MLX-4bit on M3 Max (30c) (1).md": "98a62675e073ac95c0e77fd3f2c42ba1b23ad95f82d251d0638adce2f886b124"
+  }
+}
