@@ -48,8 +48,9 @@ class Svg:
         self.s.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{C["border"]}" stroke-width="1"/>')
 
     def header(self, title, sub):
-        self.text(48, 62, "KRUPP CAPITAL", 24, C["strong"], 700, spacing="2")
-        self.text(320, 62, "· LOCAL AI STACK", 24, C["cyan"], 700, spacing="2")
+        self.s.append(f'<text x="48" y="62" font-family="{F}" font-size="24" font-weight="700" letter-spacing="2">'
+                      f'<tspan fill="{C["strong"]}">KRUPP CAPITAL</tspan>'
+                      f'<tspan fill="{C["cyan"]}"> · LOCAL AI STACK</tspan></text>')
         self.text(1552, 62, "BENCHMARK 21.12.2026", 14, C["gold"], 700, "end", spacing="2")
         self.text(48, 112, title, 34, C["strong"], 700)
         self.text(48, 146, sub, 19, C["dim"])
@@ -83,36 +84,36 @@ def bar(g, bx, y, val, color, label, sub=None, dash=None, opacity=None, maxv=200
 
 
 # ---------- Hero: Generation tok/s, Kapitsa vs oMLX ----------
-g = Svg(900, "Generation tok/s: Kapitsa links, oMLX rechts, gleiche Skala")
+g = Svg(1010, "Generation tok/s: Kapitsa links, oMLX rechts, gleiche Skala")
 g.header("Speed — Generation (tok/s)",
          "Gleicher Messwert, zwei Engines · gleiche Skala 0–200 · M3 Max, 36 GB")
 for x, title, sub in [(48, "KAPITSA — GENERATION (tok/s)", "Ein Wert je Modell · Kontext 66K"),
                       (816, "oMLX — GENERATION (tok/s)", "Zwei Werte je Modell · Kontext 1k/4k, Code (Python)")]:
-    g.rect(x, 192, 736, 612, C["panel"], C["border"], rx=10)
+    g.rect(x, 192, 736, 722, C["panel"], C["border"], rx=10)
     g.text(x + 32, 240, title, 21, C["cyan"], 700, spacing="1.5")
     g.text(x + 32, 268, sub, 16, C["dim"])
 kap = [("qwen3.6-35b-a3b-4bit", 189.9, "Agent-Ready 96 · 9/9 Tools · DFlash2"),
        ("nemotron-3.5-lightning-nvfp4", 135.6, "Agent-Ready 86 · 7/9 Tools · Standard"),
        ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 91.5, "Agent-Ready 87 · 7/9 Tools · MTP"),
        ("nemotron-labs-dory1.0-4b-nvfp4", 63.4, "Agent-Ready 72 · 5/9 Tools · Median, 3 Läufe")]
-y = 316
+y = 330
 for mid, val, sub in kap:
     m = BY_ID[mid]
     g.model_label(80, y, m, 20)
     bar(g, 80, y + 38, val, m["color"], de(val), sub)
-    y += 122
+    y += 140
 g.rect(848, 282, 18, 14, C["text"], rx=3); g.text(874, 295, "1k Kontext (Modellfarbe)", 15, C["dim"])
 g.rect(1130, 282, 18, 14, C["text"], rx=3, opacity=0.4); g.text(1156, 295, "4k Kontext (40 %)", 15, C["dim"])
 omlx = [("qwen3.6-35b-a3b-4bit", 91.1, 84.6, "PP 1.242/1.254 · Peak 19,4/20,1 GB · MMLU 88/100"),
         ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 81.7, 46.9, "PP 754/815 · Peak 22,3/22,5 GB · MTP"),
         ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", 16.1, 15.6, "PP 164/159 · Peak 16,2/16,4 GB · dense")]
-y = 348
+y = 356
 for mid, v1, v4, sub in omlx:
     m = BY_ID[mid]
     g.model_label(848, y, m, 20)
     bar(g, 848, y + 36, v1, m["color"], de(v1))
     bar(g, 848, y + 70, v4, m["color"], de(v4), sub, opacity=0.4)
-    y += 140
+    y += 152
 m = BY_ID["gemma-4-31b-it-abliterated-4bit-mlx"]
 g.model_label(848, y, m, 20)
 bar(g, 848, y + 36, 15, m["color"], "~15", "Extern · M4 Max, HF-Card · kein eigener Lauf", dash="5 4")
@@ -169,13 +170,15 @@ for i, m in enumerate(MODELS):
         if v == 0:
             g.text(cx, y + 58, "—", 24, C["muted"], 400, "middle")
         elif v == 2:
-            w = max(170, len(label) * 13 + 36)
+            w = min(248, max(170, len(label) * 13 + 36))
+            fs = 18 if len(label) <= 12 else 15
             g.rect(cx - w / 2, y + 24, w, 48, m["color"], rx=8)
-            g.text(cx, y + 56, label.upper(), 18, C["canvas"], 700, "middle", spacing="0.5")
+            g.text(cx, y + 56, label.upper(), fs, C["canvas"], 700, "middle", spacing="0.5")
         else:
-            w = max(170, len(label) * 12 + 36)
+            w = min(248, max(170, len(label) * 12 + 36))
+            fs = 17 if len(label) <= 12 else 14
             g.rect(cx - w / 2, y + 24, w, 48, C["panel2"], m["color"], rx=8)
-            g.text(cx, y + 56, label.upper(), 17, m["color"], 700, "middle", spacing="0.5")
+            g.text(cx, y + 56, label.upper(), fs, m["color"], 700, "middle", spacing="0.5")
     y += 96
     g.line(48, y, 1552, y)
 g.footer("TAKEAWAY  Trading bleibt Support für alle — Pricer, Risk-Engine und Trader entscheiden, kein Modell tradet.")
@@ -192,7 +195,7 @@ for i, m in enumerate(MODELS):
     g.text(700, y + 52, " / ".join(m["runtimes"]), 20, C["dim"])
     g.text(980, y + 52, m["role_de"], 21)
     for k, v in enumerate(m["routing"]):
-        cx = 1330 + k * 52
+        cx = 1276 + k * 72
         if v == 2:
             g.rect(cx - 16, y + 28, 32, 32, m["color"], rx=6)
         elif v == 1:
@@ -201,6 +204,6 @@ for i, m in enumerate(MODELS):
             g.text(cx, y + 54, "—", 20, C["muted"], 400, "middle")
     y += 96
 for k, lab in enumerate(["Trading", "Coding", "Analyse", "Agent/Ops"]):
-    g.text(1330 + k * 52, 208, lab, 13, C["cyan"], 700, "middle", spacing="0.5")
+    g.text(1276 + k * 72, 208, lab, 13, C["cyan"], 700, "middle", spacing="0.5")
 g.footer("TAKEAWAY  Gefüllt = Primär, Outline = Support — Trading gedeckelt, kein Modell hat Execution-Autorität.")
 g.save("kc-local-ai-overview-2026-12.svg")
