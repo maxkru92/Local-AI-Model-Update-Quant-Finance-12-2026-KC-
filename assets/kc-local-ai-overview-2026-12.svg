@@ -3,15 +3,15 @@
 <text x="48" y="62" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="2">KRUPP CAPITAL</text>
 <text x="320" y="62" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="2">· LOCAL AI STACK</text>
 <text x="1552" y="62" fill="#d4af37" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end" letter-spacing="2">BENCHMARK 21.12.2026</text>
-<text x="48" y="112" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">Local AI Stack — Übersicht</text>
-<text x="48" y="146" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Sechs Modelle, zwei Engines · Farbe = Modell, überall gleich · Routing qualitativ</text>
+<text x="48" y="112" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">Übersicht — Roster &amp; Routing</text>
+<text x="48" y="146" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Sechs Modelle, zwei Engines · Farbe = Modell · Routing qualitativ</text>
 <line x1="48" y1="168" x2="1552" y2="168" stroke="#16242e" stroke-width="1"/>
 <rect x="48" y="220" width="1504" height="88" rx="8" fill="#0a1218"/>
 <rect x="72" y="242" width="8" height="44" rx="3" fill="#00ffbb"/>
 <text x="96" y="260" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" text-anchor="start">Qwen3.6-35B-A3B</text>
 <text x="96" y="284" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="400" text-anchor="start">qwen3.6-35b-a3b-4bit</text>
-<text x="700" y="272" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Kapitsa + oMLX</text>
-<text x="980" y="272" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Daily Driver</text>
+<text x="700" y="272" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Kapitsa / oMLX</text>
+<text x="980" y="272" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Hauptmodell</text>
 <rect x="1314" y="248" width="32" height="32" rx="6" fill="#0e1820" stroke="#00ffbb" stroke-width="1"/>
 <rect x="1366" y="248" width="32" height="32" rx="6" fill="#00ffbb"/>
 <rect x="1418" y="248" width="32" height="32" rx="6" fill="#00ffbb"/>
@@ -19,8 +19,8 @@
 <rect x="72" y="338" width="8" height="44" rx="3" fill="#00e5ff"/>
 <text x="96" y="356" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" text-anchor="start">Qwen4-35B-A3B</text>
 <text x="96" y="380" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="400" text-anchor="start">nace-ai--Qwen4-35B-A3B-MLX-4bit</text>
-<text x="700" y="368" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Kapitsa + oMLX</text>
-<text x="980" y="368" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Long-context flagship candidate</text>
+<text x="700" y="368" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Kapitsa / oMLX</text>
+<text x="980" y="368" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Langkontext-Kandidat</text>
 <rect x="1314" y="344" width="32" height="32" rx="6" fill="#0e1820" stroke="#00e5ff" stroke-width="1"/>
 <rect x="1366" y="344" width="32" height="32" rx="6" fill="#00e5ff"/>
 <rect x="1418" y="344" width="32" height="32" rx="6" fill="#00e5ff"/>
@@ -30,7 +30,7 @@
 <text x="96" y="452" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" text-anchor="start">Nemotron-3.5 Lightning</text>
 <text x="96" y="476" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="400" text-anchor="start">nemotron-3.5-lightning-nvfp4</text>
 <text x="700" y="464" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Kapitsa</text>
-<text x="980" y="464" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Agent Execution Layer</text>
+<text x="980" y="464" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Agenten-Ausführung</text>
 <rect x="1314" y="440" width="32" height="32" rx="6" fill="#0e1820" stroke="#3b82f6" stroke-width="1"/>
 <rect x="1366" y="440" width="32" height="32" rx="6" fill="#0e1820" stroke="#3b82f6" stroke-width="1"/>
 <rect x="1418" y="440" width="32" height="32" rx="6" fill="#0e1820" stroke="#3b82f6" stroke-width="1"/>
@@ -39,7 +39,7 @@
 <text x="96" y="548" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" text-anchor="start">Nemotron Dory 1.0 4B</text>
 <text x="96" y="572" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="400" text-anchor="start">nemotron-labs-dory1.0-4b-nvfp4</text>
 <text x="700" y="560" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Kapitsa</text>
-<text x="980" y="560" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Sentinel / Router</text>
+<text x="980" y="560" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Wächter / Router</text>
 <rect x="1314" y="536" width="32" height="32" rx="6" fill="#0e1820" stroke="#d4af37" stroke-width="1"/>
 <rect x="1366" y="536" width="32" height="32" rx="6" fill="#0e1820" stroke="#d4af37" stroke-width="1"/>
 <text x="1434" y="562" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">—</text>
@@ -49,7 +49,7 @@
 <text x="96" y="644" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" text-anchor="start">Muse Glimmer 1.5 30B</text>
 <text x="96" y="668" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="400" text-anchor="start">Muse-Glimmer-1.5-30B-Uncensored-oQ4e</text>
 <text x="700" y="656" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">oMLX</text>
-<text x="980" y="656" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Deep Second Opinion</text>
+<text x="980" y="656" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Tiefe Zweitmeinung</text>
 <rect x="1314" y="632" width="32" height="32" rx="6" fill="#0e1820" stroke="#8b5cf6" stroke-width="1"/>
 <rect x="1366" y="632" width="32" height="32" rx="6" fill="#8b5cf6"/>
 <rect x="1418" y="632" width="32" height="32" rx="6" fill="#8b5cf6"/>
@@ -58,12 +58,15 @@
 <text x="96" y="740" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" text-anchor="start">Gemma-4-31B</text>
 <text x="96" y="764" fill="#5a7280" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="400" text-anchor="start">gemma-4-31b-it-abliterated-4bit-mlx</text>
 <text x="700" y="752" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">oMLX</text>
-<text x="980" y="752" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Researcher / Explainer</text>
+<text x="980" y="752" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Recherche / Erklärer</text>
 <rect x="1314" y="728" width="32" height="32" rx="6" fill="#0e1820" stroke="#f59e0b" stroke-width="1"/>
 <rect x="1366" y="728" width="32" height="32" rx="6" fill="#0e1820" stroke="#f59e0b" stroke-width="1"/>
 <rect x="1418" y="728" width="32" height="32" rx="6" fill="#f59e0b"/>
 <text x="1486" y="754" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">—</text>
-<text x="1330" y="804" fill="#5a7280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Trading · Coding · Analyse · Agent/Ops</text>
+<text x="1330" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="0.5">Trading</text>
+<text x="1382" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="0.5">Coding</text>
+<text x="1434" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="0.5">Analyse</text>
+<text x="1486" y="208" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="0.5">Agent/Ops</text>
 <rect x="0" y="824" width="1600" height="76" rx="0" fill="#0e1820"/>
 <line x1="0" y1="824" x2="1600" y2="824" stroke="#16242e" stroke-width="1"/>
 <text x="48" y="871" fill="#c8d6dc" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start">TAKEAWAY  Gefüllt = Primär, Outline = Support — Trading gedeckelt, kein Modell hat Execution-Autorität.</text>

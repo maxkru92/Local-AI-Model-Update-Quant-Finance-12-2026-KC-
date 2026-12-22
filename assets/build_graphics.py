@@ -21,6 +21,12 @@ M = "'JetBrains Mono', 'SF Mono', Consolas, monospace"
 W = 1600
 
 
+def de(v, dec=1):
+    """German number format: 189,9 / 1.242 — used for every value label."""
+    s = f"{v:,.{dec}f}"
+    return s.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
 class Svg:
     def __init__(self, h, label):
         self.h, self.s = h, [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" '
@@ -78,65 +84,65 @@ def bar(g, bx, y, val, color, label, sub=None, dash=None, opacity=None, maxv=200
 
 # ---------- Hero: Generation tok/s, Kapitsa vs oMLX ----------
 g = Svg(900, "Generation tok/s: Kapitsa links, oMLX rechts, gleiche Skala")
-g.header("Generation — Tokens pro Sekunde",
-         "Gleicher Messwert, zwei Engines · gleiche Skala 0–200 tok/s · M3 Max, 36 GB")
-for x, title, sub in [(48, "KAPITSA — GENERATION (tok/s)", "Speed Lane · ein Wert je Modell"),
-                      (816, "oMLX — GENERATION (TG tok/s)", "Breadth Lane · Code (Python), PP 1k/4k → TG 128")]:
+g.header("Speed — Generation (tok/s)",
+         "Gleicher Messwert, zwei Engines · gleiche Skala 0–200 · M3 Max, 36 GB")
+for x, title, sub in [(48, "KAPITSA — GENERATION (tok/s)", "Ein Wert je Modell · Kontext 66K"),
+                      (816, "oMLX — GENERATION (tok/s)", "Zwei Werte je Modell · Kontext 1k/4k, Code (Python)")]:
     g.rect(x, 192, 736, 612, C["panel"], C["border"], rx=10)
     g.text(x + 32, 240, title, 21, C["cyan"], 700, spacing="1.5")
     g.text(x + 32, 268, sub, 16, C["dim"])
-kap = [("qwen3.6-35b-a3b-4bit", 189.9, "DFlash2 · Agent-Ready 96 · 9/9 Tools"),
-       ("nemotron-3.5-lightning-nvfp4", 135.6, "Standard · Agent-Ready 86 · 7/9 Tools"),
-       ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 91.5, "MTP · Agent-Ready 87 · 7/9 Tools"),
-       ("nemotron-labs-dory1.0-4b-nvfp4", 63.4, "Standard · Median, 3 Läufe · 3.3 GB")]
+kap = [("qwen3.6-35b-a3b-4bit", 189.9, "Agent-Ready 96 · 9/9 Tools · DFlash2"),
+       ("nemotron-3.5-lightning-nvfp4", 135.6, "Agent-Ready 86 · 7/9 Tools · Standard"),
+       ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 91.5, "Agent-Ready 87 · 7/9 Tools · MTP"),
+       ("nemotron-labs-dory1.0-4b-nvfp4", 63.4, "Agent-Ready 72 · 5/9 Tools · Median, 3 Läufe")]
 y = 316
 for mid, val, sub in kap:
     m = BY_ID[mid]
     g.model_label(80, y, m, 20)
-    bar(g, 80, y + 38, val, m["color"], f"{val:.1f}", sub)
+    bar(g, 80, y + 38, val, m["color"], de(val), sub)
     y += 122
 g.rect(848, 282, 18, 14, C["text"], rx=3); g.text(874, 295, "1k Kontext (Modellfarbe)", 15, C["dim"])
 g.rect(1130, 282, 18, 14, C["text"], rx=3, opacity=0.4); g.text(1156, 295, "4k Kontext (40 %)", 15, C["dim"])
-omlx = [("qwen3.6-35b-a3b-4bit", 91.1, 84.6, "PP 1,242/1,254 · Peak 19.4/20.1 GB · MMLU 88/100"),
-        ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 81.7, 46.9, "PP 754/815 · Peak 22.3/22.5 GB · MTP"),
-        ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", 16.1, 15.6, "PP 164/159 · Peak 16.2/16.4 GB · dense")]
+omlx = [("qwen3.6-35b-a3b-4bit", 91.1, 84.6, "PP 1.242/1.254 · Peak 19,4/20,1 GB · MMLU 88/100"),
+        ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 81.7, 46.9, "PP 754/815 · Peak 22,3/22,5 GB · MTP"),
+        ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", 16.1, 15.6, "PP 164/159 · Peak 16,2/16,4 GB · dense")]
 y = 348
 for mid, v1, v4, sub in omlx:
     m = BY_ID[mid]
     g.model_label(848, y, m, 20)
-    bar(g, 848, y + 36, v1, m["color"], f"{v1:.1f}")
-    bar(g, 848, y + 70, v4, m["color"], f"{v4:.1f}", sub, opacity=0.4)
+    bar(g, 848, y + 36, v1, m["color"], de(v1))
+    bar(g, 848, y + 70, v4, m["color"], de(v4), sub, opacity=0.4)
     y += 140
 m = BY_ID["gemma-4-31b-it-abliterated-4bit-mlx"]
 g.model_label(848, y, m, 20)
-bar(g, 848, y + 36, 15, m["color"], "~15", "extern: M4 Max, HF-Card — kein eigener oMLX-Lauf", dash="5 4")
+bar(g, 848, y + 36, 15, m["color"], "~15", "Extern · M4 Max, HF-Card · kein eigener Lauf", dash="5 4")
 g.footer("TAKEAWAY  Kapitsa liefert Speed, oMLX Breite — Engine/Decoding verschieden, Werte nicht 1:1 vergleichbar.")
 g.save("kc-local-ai-hero-toks-2026-12.svg")
 
 # ---------- Aktueller Stack ----------
-stack = [("qwen3.6-35b-a3b-4bit", "Kapitsa + oMLX", "Daily Driver", ["Agent-Ready 96 · 9/9 Tools", "189.9 tok/s (Kapitsa)"]),
-         ("nace-ai--Qwen4-35B-A3B-MLX-4bit", "Kapitsa + oMLX", "Long-Context-Kandidat", ["Agent-Ready 87 · 7/9 Tools", "91.5 tok/s (Kapitsa, MTP)"]),
-         ("nemotron-3.5-lightning-nvfp4", "Kapitsa", "Agent Execution Layer", ["Agent-Ready 86 · 7/9 Tools", "135.6 tok/s"]),
-         ("nemotron-labs-dory1.0-4b-nvfp4", "Kapitsa", "Sentinel / Router", ["Agent-Ready 72 · 5/9 Tools", "63.4 tok/s (Median) · 3.3 GB"]),
-         ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", "oMLX", "Deep Second Opinion", ["16.1 tok/s TG (1k) · 15.6 (4k)", "16.2 GB Peak"]),
-         ("gemma-4-31b-it-abliterated-4bit-mlx", "oMLX", "Researcher / Erklärer", ["extern: ~15 tok/s (M4 Max)", "Agent-12 11/12 + 8/8 · 26 tok/s"])]
+stack = [("qwen3.6-35b-a3b-4bit", ["Agent-Ready 96 · 9/9 Tools", "189,9 tok/s · Kapitsa"]),
+         ("nace-ai--Qwen4-35B-A3B-MLX-4bit", ["Agent-Ready 87 · 7/9 Tools", "91,5 tok/s · Kapitsa"]),
+         ("nemotron-3.5-lightning-nvfp4", ["Agent-Ready 86 · 7/9 Tools", "135,6 tok/s · Kapitsa"]),
+         ("nemotron-labs-dory1.0-4b-nvfp4", ["Agent-Ready 72 · 5/9 Tools", "63,4 tok/s · Kapitsa"]),
+         ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", ["Generation 16,1/15,6 tok/s", "Kontext 1k/4k · oMLX"]),
+         ("gemma-4-31b-it-abliterated-4bit-mlx", ["Extern ~15 tok/s · M4 Max", "Agent-12 11/12 + 8/8"])]
 g = Svg(980, "Aktueller Stack — Modelle, Runtime, Rolle, Benchmark 21.12.2026")
-g.header("Aktueller Stack", "Local AI Setup — 12/2026 · M3 Max (30c), 36 GB · eigene Benchmarks 21.12.2026, Gemma extern")
-for label, x in [("MODELL", 48), ("RUNTIME", 640), ("ROLLE BEI KC", 880), ("BENCHMARK 21.12.2026", 1180)]:
+g.header("Stack — Modelle & Rollen", "Local AI Setup 12/2026 · M3 Max, 36 GB · Gemma extern")
+for label, x in [("MODELL", 48), ("ENGINE", 640), ("ROLLE", 880), ("MESSWERTE", 1180)]:
     g.text(x, 208, label, 16, C["cyan"], 700, spacing="1.5")
 g.line(48, 224, 1552, 224)
 y = 224
-for i, (mid, runtime, role, bench) in enumerate(stack):
+for i, (mid, bench) in enumerate(stack):
     if i % 2 == 0:
         g.rect(48, y + 4, 1504, 96, C["panel"], rx=8)
     g.model_label(48, y + 46, BY_ID[mid])
-    g.text(640, y + 62, runtime, 21)
-    g.text(880, y + 62, role, 21)
+    g.text(640, y + 62, " / ".join(BY_ID[mid]["runtimes"]), 21)
+    g.text(880, y + 62, BY_ID[mid]["role_de"], 21)
     for j, ln in enumerate(bench):
         g.text(1180, y + 44 + j * 28, ln, 20, C["dim"], font=M)
     y += 104
     g.line(48, y, 1552, y)
-g.footer("TAKEAWAY  Qwen3.6 führt, Qwen4 bringt Kontext, Nemotron führt aus, Dory wacht, Glimmer + Gemma denken tief.")
+g.footer("TAKEAWAY  Qwen3.6 führt, Qwen4 bringt Kontext, Lightning führt aus, Dory wacht, Glimmer + Gemma denken tief.")
 g.save("kc-local-ai-stack-2026-12.svg")
 
 # ---------- Stärke-Disziplinen ----------
@@ -146,7 +152,7 @@ notes = {("nemotron-labs-dory1.0-4b-nvfp4", 0): "Support (Vorfilter)",
          ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", 0): "Support (Sparring)",
          ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", 1): "Primär (Review)"}
 g = Svg(940, "Stärke-Disziplinen — Quant Trading, Quant Coding, Quant Analyse, Agent Ops")
-g.header("Stärke-Disziplinen", "KC-Routing, qualitativ — kein Score, kein Benchmark · Primär = erste Wahl · Support = zuarbeiten/prüfen")
+g.header("Disziplinen — KC-Routing", "KC-Routing, qualitativ — kein Score, kein Benchmark · Primär = erste Wahl · Support = zuarbeiten/prüfen")
 xs = [48, 560, 820, 1080, 1340]
 for label, x in zip(["MODELL", "QUANT TRADING", "QUANT CODING", "QUANT ANALYSE", "AGENT / OPS"], xs):
     g.text(x if x == 48 else x + 110, 208, label, 16, C["cyan"], 700,
@@ -177,14 +183,14 @@ g.save("kc-local-ai-disciplines-2026-12.svg")
 
 # ---------- Übersicht ----------
 g = Svg(900, "KC Local AI Stack Übersicht — Roster, Rolle, Routing")
-g.header("Local AI Stack — Übersicht", "Sechs Modelle, zwei Engines · Farbe = Modell, überall gleich · Routing qualitativ")
+g.header("Übersicht — Roster & Routing", "Sechs Modelle, zwei Engines · Farbe = Modell · Routing qualitativ")
 y = 220
 for i, m in enumerate(MODELS):
     if i % 2 == 0:
         g.rect(48, y, 1504, 88, C["panel"], rx=8)
     g.model_label(72, y + 40, m)
-    g.text(700, y + 52, " + ".join(m["runtimes"]), 20, C["dim"])
-    g.text(980, y + 52, m["role"], 21)
+    g.text(700, y + 52, " / ".join(m["runtimes"]), 20, C["dim"])
+    g.text(980, y + 52, m["role_de"], 21)
     for k, v in enumerate(m["routing"]):
         cx = 1330 + k * 52
         if v == 2:
@@ -194,6 +200,7 @@ for i, m in enumerate(MODELS):
         else:
             g.text(cx, y + 54, "—", 20, C["muted"], 400, "middle")
     y += 96
-g.text(1330, y + 8, "Trading · Coding · Analyse · Agent/Ops", 15, C["muted"], 400, "middle")
+for k, lab in enumerate(["Trading", "Coding", "Analyse", "Agent/Ops"]):
+    g.text(1330 + k * 52, 208, lab, 13, C["cyan"], 700, "middle", spacing="0.5")
 g.footer("TAKEAWAY  Gefüllt = Primär, Outline = Support — Trading gedeckelt, kein Modell hat Execution-Autorität.")
 g.save("kc-local-ai-overview-2026-12.svg")
