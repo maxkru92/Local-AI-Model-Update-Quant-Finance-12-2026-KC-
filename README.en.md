@@ -3,7 +3,7 @@
 [Deutsch](README.md) · M3 Max (30c), 36 GB · Kapitsa + oMLX ·
 Benchmarks 2026-12-21
 
-![KC Local AI Stack overview](assets/kc-local-ai-overview-2026-12.svg)
+![KC Local AI Stack overview](assets/kc-local-ai-hero-toks-2026-12.svg)
 
 - **Qwen3.6** leads: Agent-Ready **96**, 9/9 tools, 189.9 tok/s, MMLU 88/100.
 - **Qwen4** brings context (87), **Nemotron Lightning** executes (86),
