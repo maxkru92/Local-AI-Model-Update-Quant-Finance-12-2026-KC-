@@ -84,12 +84,12 @@ def bar(g, bx, y, val, color, label, sub=None, dash=None, opacity=None, maxv=200
 
 
 # ---------- Hero: Generation tok/s, Kapitsa vs oMLX ----------
-g = Svg(1010, "Generation tok/s: Kapitsa links, oMLX rechts, gleiche Skala")
+g = Svg(1040, "Generation tok/s: Kapitsa links, oMLX rechts, gleiche Skala")
 g.header("Speed — Generation (tok/s)",
          "Gleicher Messwert, zwei Engines · gleiche Skala 0–200 · M3 Max, 36 GB")
 for x, title, sub in [(48, "KAPITSA — GENERATION (tok/s)", "Ein Wert je Modell · Kontext 66K"),
                       (816, "oMLX — GENERATION (tok/s)", "Zwei Werte je Modell · Kontext 1k/4k, Code (Python)")]:
-    g.rect(x, 192, 736, 722, C["panel"], C["border"], rx=10)
+    g.rect(x, 192, 736, 752, C["panel"], C["border"], rx=10)
     g.text(x + 32, 240, title, 21, C["cyan"], 700, spacing="1.5")
     g.text(x + 32, 268, sub, 16, C["dim"])
 kap = [("qwen3.6-35b-a3b-4bit", 189.9, "Agent-Ready 96 · 9/9 Tools · DFlash2"),
@@ -100,14 +100,16 @@ y = 330
 for mid, val, sub in kap:
     m = BY_ID[mid]
     g.model_label(80, y, m, 20)
-    bar(g, 80, y + 38, val, m["color"], de(val), sub)
-    y += 140
+    bar(g, 80, y + 36, val, m["color"], de(val))
+    g.text(80, y + 122, sub, 15, C["muted"], font=M)
+    y += 152
 g.rect(848, 282, 18, 14, C["text"], rx=3); g.text(874, 295, "1k Kontext (Modellfarbe)", 15, C["dim"])
 g.rect(1130, 282, 18, 14, C["text"], rx=3, opacity=0.4); g.text(1156, 295, "4k Kontext (40 %)", 15, C["dim"])
+# legend sits above the row grid; first oMLX row aligns with first Kapitsa row
 omlx = [("qwen3.6-35b-a3b-4bit", 91.1, 84.6, "PP 1.242/1.254 · Peak 19,4/20,1 GB · MMLU 88/100"),
         ("nace-ai--Qwen4-35B-A3B-MLX-4bit", 81.7, 46.9, "PP 754/815 · Peak 22,3/22,5 GB · MTP"),
         ("Muse-Glimmer-1.5-30B-Uncensored-oQ4e", 16.1, 15.6, "PP 164/159 · Peak 16,2/16,4 GB · dense")]
-y = 356
+y = 330
 for mid, v1, v4, sub in omlx:
     m = BY_ID[mid]
     g.model_label(848, y, m, 20)
