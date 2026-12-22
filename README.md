@@ -193,36 +193,3 @@ in 348 s, 26 tok/s. Kein exakter oMLX-Benchmark zu diesem Namen gefunden —
 oMLX-Treffer waren andere Builds (Huihui-oQ8e, 8bit, Heretic) und wurden
 bewusst nicht übernommen. Details:
 [benchmarks/2026-12-21](benchmarks/2026-12-21/README.md#gemma-4-31b--externe-werte-exakt-dieses-modell).
-
-## Archiv-Regel (gilt für jedes Update)
-
-Die Modelle eines Altstands waren damals real im Einsatz. Deshalb wird bei
-**jedem** Update zuerst der komplette bisherige Stand — README(s), Grafiken,
-Daten — in einen beschrifteten Unterordner kopiert, bevor er ersetzt wird:
-
-```
-archive/<YYYY-MM-DD>__<slug>/     z. B. archive/2026-10-24__local-ai-setup/
-```
-
-Datum = Veröffentlichungsdatum des Altstands (letzter Commit dieses Stands),
-Slug = sprechende Bezeichnung des Setups. Jeder Archiv-Ordner bekommt eine
-`ARCHIVE.md` mit Provenienz (Commits, Daten, Dateiliste, SHA-256).
-Archivierte Stände werden **nie nachträglich korrigiert** — Zeitdokument,
-keine Schönfärberei. Index: [archive/README.md](archive/README.md).
-
-Erster Fall: [Local AI Setup — 10/2026](archive/2026-10-24__local-ai-setup/README.md)
-(Stand 24.10.2026, oMLX/MLX-Workflow mit OptiQ-Beispiel), ersetzt durch dieses
-Update vom 21.12.2026.
-
-## Daten & Grafik
-
-- [data/models.json](data/models.json) — Roster + KC-Routing, Single Source of Truth
-- [data/benchmarks-2026-12-21.json](data/benchmarks-2026-12-21.json) — Benchmark-Rohdaten
-- [assets/kc-local-ai-overview-2026-12.svg](assets/kc-local-ai-overview-2026-12.svg) —
-  Übersichtsgrafik im KC-Design-System v2.0 (Canvas `#04080c`, Cyan `#00e5ff`,
-  Green `#00ffbb`, Gold `#d4af37`, Violet `#8b5cf6`, Blue `#3b82f6`)
-- [assets/kc-local-ai-stack-2026-12.svg](assets/kc-local-ai-stack-2026-12.svg) —
-  Aktueller Stack als lesbare Grafik (Tabelle zusätzlich als Text im README)
-- [assets/kc-local-ai-disciplines-2026-12.svg](assets/kc-local-ai-disciplines-2026-12.svg) —
-  Stärke-Disziplinen als lesbare Grafik
-- [docs/index.html](docs/index.html) — interaktive ECharts-Version der Benchmarks
