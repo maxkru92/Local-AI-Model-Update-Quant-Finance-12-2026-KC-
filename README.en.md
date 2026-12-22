@@ -22,8 +22,12 @@ Runtimes: **Kapitsa** (speed lane) + **oMLX** (breadth lane)
   always-on sentinel/router.
 - **Muse Glimmer 1.5 30B argues back.** Only 16.1 tok/s on oMLX, but dense
   and multimodal — the deep second opinion for model critique.
-- **Gemma-4-31B** stays on the roster as researcher/explainer but was **not**
-  in the 2026-12-21 benchmark package — no run, no number.
+- **Gemma-4-31B stays** on the roster as researcher/explainer. No own run in
+  the 2026-12-21 package, but exact external numbers for the same model
+  (`divinetribe/gemma-4-31b-it-abliterated-4bit-mlx`): **~15 tok/s on M4 Max**
+  (HF model card, mlx-lm 0.21+) and **Agent-12: 11/12 easy, 8/8 hard,
+  26 tok/s on M5 Max** (maintainer measurement). No exact oMLX benchmark
+  under this name was found; oMLX hits were other builds and were excluded.
 
 > **Governance, non-negotiable:** no local model has signal or execution
 > authority. Quant trading is deliberately capped at **Support** for every

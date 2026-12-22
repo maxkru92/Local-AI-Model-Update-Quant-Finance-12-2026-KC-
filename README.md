@@ -22,8 +22,11 @@ Runtimes: **Kapitsa** (Speed Lane) + **oMLX** (Breadth Lane)
   Sentinel/Router, immer an, billig, klein.
 - **Muse Glimmer 1.5 30B widerspricht.** Nur 16.1 tok/s in oMLX, aber dicht,
   multimodal und als Deep Second Opinion für Modellkritik gesetzt.
-- **Gemma-4-31B** bleibt Researcher/Erklärer im Roster, war im
-  Benchmark-Paket vom 21.12.2026 aber **nicht enthalten** — kein Lauf, keine Zahl.
+- **Gemma-4-31B bleibt** Researcher/Erklärer im Roster. Kein eigener Lauf im
+  Paket vom 21.12.2026, aber exakte externe Werte zum selben Modell
+  (`divinetribe/gemma-4-31b-it-abliterated-4bit-mlx`): **~15 tok/s auf M4 Max**
+  (HF-Model-Card, mlx-lm 0.21+) und **Agent-12: 11/12 easy, 8/8 hard,
+  26 tok/s auf M5 Max** (Maintainer-Messung).
 
 > **Governance, nicht verhandelbar:** Kein lokales Modell hat Signal- oder
 > Execution-Autorität. Quant Trading ist für jedes Modell bewusst auf
@@ -39,7 +42,7 @@ Runtimes: **Kapitsa** (Speed Lane) + **oMLX** (Breadth Lane)
 | `nemotron-3.5-lightning-nvfp4` | Kapitsa | Agent Execution Layer | Agent-Ready 86 · 7/9 Tools · 135.6 tok/s |
 | `nemotron-labs-dory1.0-4b-nvfp4` | Kapitsa | Sentinel / Router | Agent-Ready 72 · 5/9 Tools · 63.4 tok/s (Median) · 3.3 GB |
 | `Muse-Glimmer-1.5-30B-Uncensored-oQ4e` | oMLX | Deep Second Opinion | 16.1 tok/s TG (1k) · 15.6 tok/s (4k) · 16.2 GB Peak |
-| `gemma-4-31b-it-abliterated-4bit-mlx` | oMLX | Researcher / Erklärer | kein Lauf im Paket vom 21.12.2026 |
+| `gemma-4-31b-it-abliterated-4bit-mlx` | oMLX | Researcher / Erklärer | extern: ~15 tok/s (M4 Max, HF-Card) · Agent-12 11/12 + 8/8, 26 tok/s (M5 Max) |
 
 Zwei Lanes, ein Grund: **Kapitsa** ist auf Qwen + Nemotron spezialisiert und
 liefert den Durchsatz für Agenten-Arbeit. **oMLX** trägt die Breite — dichte
@@ -166,8 +169,18 @@ Zusatzfähigkeit, Herkunft prüfen, keine ungeprüften client-facing Outputs.
 ### Gemma-4-31B — Researcher / Erklärer
 31B dense, 128k Kontext, abliterated Dritt-Edit. Einsatz: wissens-/mathe-
 dichte Recherche, Konzepte erklären, Doku und Lehrmaterial entwerfen.
-Grenzen: langsames dense Decode, schwaches Tool-/Agenten-Profil — kein
-Agenten-Loop. Im Benchmark-Paket vom 21.12.2026 nicht enthalten.
+Grenzen: langsames dense Decode, schwaches Tool-/Agenten-Profil im
+KC-Einsatz — kein Agenten-Loop bei uns, auch wenn Agent-12 extern stark
+aussieht. Externe Benchmarks zum exakt diesem Modell
+(`divinetribe/gemma-4-31b-it-abliterated-4bit-mlx`, Basis
+`null-space/gemma-4-31b-it-abliterated`, 4-bit affine g64, 17.3 GB,
+128K Kontext): ~15 tok/s auf M4 Max mit mlx-lm 0.21+ laut
+[HF-Model-Card](https://huggingface.co/divinetribe/gemma-4-31b-it-abliterated-4bit-mlx);
+Agent-12 des Maintainers auf M5 Max 128 GB: 11/12 easy in 92 s, 8/8 hard
+in 348 s, 26 tok/s. Kein exakter oMLX-Benchmark zu diesem Namen gefunden —
+oMLX-Treffer waren andere Builds (Huihui-oQ8e, 8bit, Heretic) und wurden
+bewusst nicht übernommen. Details:
+[benchmarks/2026-12-21](benchmarks/2026-12-21/README.md#gemma-4-31b--externe-werte-exakt-dieses-modell).
 
 ## Archiv-Regel (gilt für jedes Update)
 

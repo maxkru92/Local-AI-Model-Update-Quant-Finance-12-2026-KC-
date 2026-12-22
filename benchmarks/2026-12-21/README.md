@@ -72,10 +72,48 @@ Batch (TG tok/s): 1× 16.1 · 2× 29.7 (1.84×) · 4× 52.2 (3.24×) —
 skaliert am besten im Batch, bleibt absolut aber das langsamste Modell:
 dichtes 30B ohne Draft. Rolle ist Urteil, nicht Durchsatz.
 
-## Nicht enthalten
+## Gemma-4-31B — externe Werte, exakt dieses Modell
 
-- **gemma-4-31b-it-abliterated-4bit-mlx**: kein Lauf im Paket. Keine Zahl,
-  keine Schätzung.
+Kein eigener Lauf im Paket vom 21.12.2026. Auf Maximilians Wunsch wurden
+externe Benchmarks **nur** für den exakten Namen übernommen:
+`divinetribe/gemma-4-31b-it-abliterated-4bit-mlx` auf Hugging Face —
+4-bit-MLX-Quantisierung von `null-space/gemma-4-31b-it-abliterated`
+(BF16), 4-bit affine, group size 64, MLX safetensors, 17.3 GB,
+31B dense, 128K Kontext.
+Quelle: https://huggingface.co/divinetribe/gemma-4-31b-it-abliterated-4bit-mlx
+
+| Messung | Wert | Hardware / Setup | Quelle |
+|---|---:|---|---|
+| Throughput | ~15 tok/s | M4 Max, mlx-lm 0.21+ | HF-Model-Card des exakten Modells |
+| Agent-12 easy | 11/12 in 92 s | M5 Max, 128 GB, Agent-12-Harness | Maintainer (claude-code-local) |
+| Agent-12 hard | 8/8 in 348 s | M5 Max, 128 GB, Agent-12-Harness | Maintainer (claude-code-local) |
+| Agent-12 Speed | 26 tok/s | M5 Max, 128 GB | Maintainer (claude-code-local) |
+
+Agent-12-Quelle: https://github.com/nicedreamzapp/claude-code-local/blob/HEAD/docs/FULL-GUIDE.md
+und https://nicedreamzapp.github.io/claude-code-local/which-local-model-claude-code/
+— letztere Seite nennt in derselben Tabelle die exakte HF-ID
+`divinetribe/gemma-4-31b-it-abliterated-4bit-mlx` für „Gemma 4 31B, 4-bit“.
+Agent-12 läuft in einem eigenen schlanken Harness (Temperatur 0, frische
+Sandbox pro Task), nicht in Claude Code und nicht in oMLX — Werte sind
+deshalb nicht mit den KC-oMLX-Läufen vom 21.12.2026 vergleichbar.
+
+**oMLX:** Kein Benchmark zum exakten Namen
+`gemma-4-31b-it-abliterated-4bit-mlx` auf omlx.ai gefunden (Suche
+22.12.2026). Gefundene oMLX-Läufe waren andere Builds —
+`Huihui-gemma-4-31B-it-abliterated-v2-oQ8e-mtp`, `gemma-4-31b-it-8bit`,
+`gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit` — und wurden bewusst
+**nicht** übernommen. Ebenso ausgeschlossen:
+`divinetribe/Huihui-gemma-4-31B-it-abliterated-4bit-mlx` (huihui-ais
+Abliteration statt null-spaces, trotz gleicher Größe).
+
+Hinweis zur HF-Card: Sie nennt 17.3 GB und zugleich „~16 GB on disk“ —
+beide Angaben stehen so in der Card; hier wird 17.3 GB als
+Hub-Gesamtgröße geführt.
+
+## Nicht enthalten (eigene Läufe)
+
+- **gemma-4-31b-it-abliterated-4bit-mlx**: kein eigener Lauf im Paket,
+  nur die externen Werte oben.
 - Nemotron-Modelle und Dory wurden nur in Kapitsa gemessen, Glimmer nur in
   oMLX. Nur Qwen3.6 und Qwen4 haben Werte aus beiden Engines.
 

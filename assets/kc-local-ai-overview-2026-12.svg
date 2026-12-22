@@ -128,7 +128,7 @@
 <text x="1435" y="826" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
 <rect x="64" y="852" width="8" height="40" rx="2" fill="#3b82f6"/>
 <text x="86" y="870" fill="#e6f1f5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Gemma-4-31B abliterated</text>
-<text x="86" y="889" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">oMLX · Researcher — kein Lauf 21.12.</text>
+<text x="86" y="889" fill="#8fa3ad" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">oMLX · Researcher · extern ~15 tok/s (M4 Max)</text>
 <rect x="678" y="856" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>
 <text x="760" y="878" fill="#00e5ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="1">SUPPORT</text>
 <rect x="903" y="856" width="164" height="34" rx="5" fill="#0a2a38" stroke="#16242e" stroke-width="1"/>

@@ -102,8 +102,9 @@
         2,
         0
       ],
-      "strengths": "Knowledge/math-dense research, explanations, documentation and teaching material.",
-      "limits": "Slow dense decode, weak tool/agent profile; abliterated third-party edit; not in the 2026-12-21 benchmark package."
+      "strengths": "Knowledge/math-dense research, explanations, documentation and teaching material. External exact-model benchmarks: ~15 tok/s on M4 Max (HF card, mlx-lm 0.21+); Agent-12 11/12 easy, 8/8 hard, 26 tok/s on M5 Max 128 GB (maintainer).",
+      "limits": "Slow dense decode, weak tool/agent profile in KC use; abliterated third-party edit (null-space base); no own run in 2026-12-21 package and no exact oMLX benchmark found under this name (other builds excluded).",
+      "hf_id": "divinetribe/gemma-4-31b-it-abliterated-4bit-mlx"
     }
   ]
 }

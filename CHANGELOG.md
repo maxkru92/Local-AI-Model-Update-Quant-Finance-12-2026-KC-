@@ -23,5 +23,9 @@
   Archiv — OptiQ ist ein Quantisierungs-Toolkit, keines der aktuellen
   Modelle ist ein OptiQ-Build.
 - Interaktive ECharts-Version der Benchmarks: `docs/index.html`.
-- Offen markiert: Gemma-4-31B war im Benchmark-Paket nicht enthalten;
-  oMLX-Metadaten nennen Qwen4 „8bit“ trotz `MLX-4bit` im Namen.
+- Offen markiert: oMLX-Metadaten nennen Qwen4 „8bit“ trotz `MLX-4bit` im Namen.
+- Nachtrag 22.12.2026: Gemma-4-31B bleibt im Roster. Externe Benchmarks
+  nur zum exakten Modell `divinetribe/gemma-4-31b-it-abliterated-4bit-mlx`
+  ergänzt (~15 tok/s M4 Max laut HF-Card; Agent-12 11/12 easy, 8/8 hard,
+  26 tok/s auf M5 Max). Kein exakter oMLX-Benchmark zu diesem Namen
+  gefunden; andere Builds (Huihui, 8bit, Heretic) bewusst ausgeschlossen.
